@@ -4,8 +4,8 @@ My example is ment for Active Directory. You can use different LDAP search filte
 
 *     (objectClass=person)
 *     (objectCategory=person)(objectClass=user)
-*     (objectCategory=person)(objectClass=user)( !(userAccountControl:1.2.840.113556.1.4.803:=2)) all active users
-*     (objectCategory=person)(objectClass=user)(!cn=andy) all user objects but andy 
+*     (objectCategory=person)(objectClass=user)( !(userAccountControl:1.2.840.113556.1.4.803:=2)) _all active users_
+*     (objectCategory=person)(objectClass=user)(!cn=andy) _all user objects but andy_
 
 PS! Do not include LDAP search ampersand (&), it will be added automatically, as the function looks like
 
