@@ -99,8 +99,6 @@ Possible errors you might experience with this test include:
 
   * **User synchronization errors.** This can occur due to a variety of reasons, but usually points to an error in the plugin settings. Individual error messages & debug logs should tell you what you need to change.
 
-Usually, problems will occur due to existing non-LDAP users, or queries returning no results
-
 #### If this test passes, the plugin should be working. You should be able to login via the UI w/o any trouble.
 
 ## If all of these tests pass
