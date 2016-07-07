@@ -33,6 +33,8 @@ Replace:
 [JXplorer](http://jxplorer.org/) may be useful to troubleshoot your LDAP server configuration.
 
 > JXplorer is a cross platform LDAP browser and editor. It is a standards compliant general purpose LDAP client that can be used to search, read and edit any standard LDAP directory, or any directory service with an LDAP or DSML interface.
+
+
 ## Checking for a PHP LDAP issue
 
 To check if there's a problem with your PHP configuration, you can run the following script as a test.
