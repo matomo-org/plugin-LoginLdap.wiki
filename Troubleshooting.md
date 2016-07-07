@@ -4,9 +4,12 @@ This document provides a general process for troubleshooting LDAP connectivity i
 
 Problems can occur due to LDAP server configuration, PHP configuration, plugin configuration or due to an unknown bug in the plugin. Each section deals w/ determining whether one of these causes is the real cause.
 
+
 ## Checking for an LDAP server configuration issue
 
 To check if there's a problem with the LDAP server, simply attempt to connect, bind and query the server outside of Piwik, using the settings used for LoginLdap.
+
+### ldapsearch 
 
 For example, on linux you can issue an `ldapsearch` command, like:
 
@@ -25,6 +28,11 @@ Replace:
 
 #### If it works, move on to the next test. Otherwise, there is a problem with your LDAP settings, LDAP server configuration or your LDAP client configuration.
 
+### LDAP client
+
+[JXplorer](http://jxplorer.org/) may be useful to troubleshoot your LDAP server configuration.
+
+> JXplorer is a cross platform LDAP browser and editor. It is a standards compliant general purpose LDAP client that can be used to search, read and edit any standard LDAP directory, or any directory service with an LDAP or DSML interface.
 ## Checking for a PHP LDAP issue
 
 To check if there's a problem with your PHP configuration, you can run the following script as a test.
