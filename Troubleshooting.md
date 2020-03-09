@@ -5,6 +5,15 @@ This document provides a general process for troubleshooting LDAP connectivity i
 Problems can occur due to LDAP server configuration, PHP configuration, plugin configuration or due to an unknown bug in the plugin. Each section deals w/ determining whether one of these causes is the real cause.
 
 
+## Getting the error "Could not bind as LDAP admin."
+
+Try the following steps:
+* try prefixing the LDAP url by `ldaps://` and try again?
+* Check that the LDAP credentials in Matomo's backend are admin LDAP credentials
+* also check the Ldap Searchfilter is correct eg. `(objectClass=person)`
+* [check for LDAP connection issue.](https://github.com/matomo-org/plugin-LoginLdap/wiki/Troubleshooting#checking-for-an-ldap-server-configuration-issue) by issuing an `ldapsearch` command with the credentials you have configured with your ldap server.
+
+
 ## Checking for an LDAP server configuration issue
 
 To check if there's a problem with the LDAP server, simply attempt to connect, bind and query the server outside of Piwik, using the settings used for LoginLdap.
